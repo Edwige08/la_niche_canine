@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Leckerli+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+    <link rel="stylesheet" href="style/main.css" />
+    <title>La Niche Canine</title>
+</head>
+
+<body>
+    <header>
+        <custom-navbar></custom-navbar>
+
+
+        <div class="hero flex-row-evenly">
+            <img class="hero-image" src="/assets/la_niche_canine_dog.png"
+                alt="Image d'illustrationd'un chien et sa niche">
+            <h1 class="leckerli-one-regular hero-text text-secondary-dark">
+                Trouvez la niche idéale pour votre plus fidèle compagnon
+            </h1>
+        </div>
+
+    </header>
+
+    <main class="wrapper">
+
+        <section class="flex-col-center">
+
+            <div class="searchbar">
+                <form class="form-input">
+                    <label for="input-search"></label>
+                    <input type="text" class="input" placeholder="ex : Nom ou référence...">
+                    <custom-button>Rechercher</custom-button>
+                </form>
+                <form class="form-select">
+                    <label for="order-by">Trier par : </label>
+                    <select name="order-by" id="order-by" class="select">
+                        <option value="price-asc">Prix croissant</option>
+                        <option value="price-desc">Prix décroissant</option>
+                        <option value="name-asc">Nom A-Z</option>
+                        <option value="name-desc">Nom Z-A</option>
+                        <option value="date-desc">Date de publication</option>
+                    </select>
+                </form>
+            </div>
+        </section>
+        
+        <section class="grid">
+            
+            <custom-card>
+                <img class="card-img" src="/assets/doghouse_to_the_moon_1.jpg" alt="Niche pour chien 'To The Moon'">
+                <h2 class="card-product-title"><a href="/product.html">Niche "TO THE MOON"</a></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                <a href="#">+ Plus d'info</a>
+                <div class="flex-row-between">
+                    <p class="card-price">100.00 €</p>
+                    <div class="flex-row-center">
+                        <custom-button-circle2 variant="fav"></custom-button-circle2>
+                        <custom-button-circle2 variant="cart"></custom-button-circle2>
+                    </div>
+                </div>
+                
+            </custom-card>
+            <custom-card>
+                <img class="card-img" src="/assets/doghouse_baril.jpg" alt="Niche pour chien 'Baril'">
+                <h2 class="card-product-title"><a href="/product.html">Niche "BARIL"</a></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                <a href="#">+ Plus d'info</a>
+                <div class="flex-row-between">
+                    <p class="card-price">100.00 €</p>
+                    <div class="flex-row-center">
+                        <custom-button-circle2 variant="fav"></custom-button-circle2>
+                        <custom-button-circle2 variant="cart"></custom-button-circle2>
+                    </div>
+                </div>
+            </custom-card>
+            <custom-card>
+                <img class="card-img" src="/assets/doghouse_to_the_moon_1.jpg" alt="Niche pour chien 'To The Moon'">
+                <h2 class="card-product-title"><a href="/product.html">Niche "TO THE MOON"</a></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                <a href="#">+ Plus d'info</a>
+                <div class="flex-row-between">
+                    <p class="card-price">100.00 €</p>
+                    <div class="flex-row-center">
+                        <custom-button-circle2 variant="fav"></custom-button-circle2>
+                        <custom-button-circle2 variant="cart"></custom-button-circle2>
+                    </div>
+                </div>
+            </custom-card>
+            <custom-card>
+                <img class="card-img" src="/assets/doghouse_baril.jpg" alt="Niche pour chien 'Baril'">
+                <h2 class="card-product-title"><a href="/product.html">Niche "BARIL"</a></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                <a href="#">+ Plus d'info</a>
+                <div class="flex-row-between">
+                    <p class="card-price">100.00 €</p>
+                    <div class="flex-row-center">
+                        <custom-button-circle2 variant="fav"></custom-button-circle2>
+                        <custom-button-circle2 variant="cart"></custom-button-circle2>
+                    </div>
+                </div>
+            </custom-card>
+            <custom-card>
+                <img class="card-img" src="/assets/doghouse_to_the_moon_1.jpg" alt="Niche pour chien 'To The Moon'">
+                <h2 class="card-product-title"><a href="/product.html">Niche "TO THE MOON"</a></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                <a href="#">+ Plus d'info</a>
+                <div class="flex-row-between">
+                    <p class="card-price">100.00 €</p>
+                    <div class="flex-row-center">
+                        <custom-button-circle2 variant="fav"></custom-button-circle2>
+                        <custom-button-circle2 variant="cart"></custom-button-circle2>
+                    </div>
+                </div>
+            </custom-card>
+            <custom-card>
+                <img class="card-img" src="/assets/doghouse_baril.jpg" alt="Niche pour chien 'Baril'">
+                <h2 class="card-product-title"><a href="/product.html">Niche "BARIL"</a></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit...</p>
+                <a href="#">+ Plus d'info</a>
+                <div class="flex-row-between">
+                    <p class="card-price">100.00 €</p>
+                    <div class="flex-row-center">
+                        <custom-button-circle2 variant="fav"></custom-button-circle2>
+                        <custom-button-circle2 variant="cart"></custom-button-circle2>
+                    </div>
+                </div>
+            </custom-card>
+        </section>
+
+    </main>
+
+    <custom-footer></custom-footer>
+    
+    <script src="/components/button.js" defer></script>
+    <script src="/components/button-circle-fav-or-cart.js" defer></script>
+    <script src="/components/card.js" defer type="module"></script>
+    <script src="/components/navbar.js" defer></script>
+    <script src="/components/footer.js" defer></script>
+</body>
+
+</html>

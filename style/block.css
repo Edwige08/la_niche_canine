@@ -1,0 +1,214 @@
+/* Les détails du design, comme par exemple une card */
+
+nav {
+    margin-inline: 40px;
+    margin-block: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: var(--space-4);
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-primary-dark);
+}
+
+.hero {
+    height: 300px;
+    background-color: var(--color-secondary);
+    margin-bottom: var(--space-4);
+}
+
+.hero-image {
+    height: 200px;
+}
+
+.hero-text {
+    max-width: 49rem;
+    text-align: center;
+    font-size: var(--text-3xl);
+}
+
+.searchbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 95px;
+    width: clamp(300px, 80%, 800px);
+    padding: var(--space-4);
+    background-color: #D9D9D9;
+    border-radius: var(--radius-lg);
+    box-sizing: border-box;
+    margin-bottom: var(--space-4);
+}
+
+.input,
+.select {
+    border: 1px solid;
+    border-radius: var(--radius-md);
+    padding: var(--space-2);
+}
+
+.form-input {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+}
+
+.form-select {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+}
+
+.btn-yellow {
+    background-color: var(--color-warning);
+    border: none;
+    border-radius: var(--radius-md);
+    padding: var(--space-2) var(--space-4);
+    color: var(--color-warning-dark);
+    cursor: pointer;
+}
+
+/* Card styles */
+
+.card {
+    max-width: 392px;
+    border: 1px solid lightgray;
+    border-radius: var(--radius-lg);
+    padding: var(--space-4);
+    background-color: var(--color-background-card);
+    box-shadow: var(--shadow-md);
+}
+
+.card-img {
+    width: 100%;
+    height: 250px;
+    border-start-end-radius: var(--radius-3xl);
+    border-start-start-radius: var(--radius-3xl);
+    margin-bottom: var(--space-4);
+    object-fit: cover;
+    object-position: center;
+}
+
+.card-product-title {
+    font-size: var(--text-lg);
+    color: var(--color-primary-dark);
+}
+
+.card-product-title a {
+    color: var(--color-primary-dark);
+    text-decoration: none;
+}
+
+.card-product-title a:hover {
+    text-decoration: underline;
+}
+
+.card-price {
+    font-size: var(--text-lg);
+    font-weight: bold;
+    color: var(--color-primary-dark);
+}
+
+/* Product page styles */
+
+.product-section {
+    border-radius: var(--radius-lg);
+    border: 1px solid lightgray;
+    box-shadow: var(--shadow-md);
+    padding: var(--space-4);
+    margin: 0 auto;
+    max-width: 500px;
+}
+
+.product-section img {
+    width: 100%;
+    border-radius: var(--radius-lg);
+}
+
+.product-section h2 {
+    font-family: "Leckerli One", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: var(--text-3xl);
+    text-align: center;
+    color: var(--color-secondary-dark);
+}
+
+.product-price {
+    font-size: var(--text-xl);
+    font-weight: bold;
+    text-align: end;
+    width: 100%;
+    color: var(--color-secondary-dark);
+}
+
+.product-section h3 {
+    font-size: var(--text-lg);
+    color: var(--color-primary-dark);
+}
+
+/* basket page styles */
+
+.basket-section {
+    border-radius: var(--radius-lg);
+    border: 1px solid lightgray;
+    padding: var(--space-4);
+    margin: 0 auto;
+    max-width: 800px;
+}
+.basket-section article {
+    border-radius: var(--radius-lg);
+    border: 1px solid lightgray;
+    padding: var(--space-2);
+    display: flex;
+    flex-direction: row;
+    gap: var(--space-2);
+    width: 100%;
+}
+.basket-section img {
+    width: 150px;
+    height: 150px;
+    border-radius: var(--radius-lg);
+    object-fit: cover;
+    object-position: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+.basket-section h2 {
+    width: 100%;
+    font-style: normal;
+    font-size: var(--text-lg);
+    color: var(--color-secondary-dark);
+}
+.basket-section > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: var(--space-2);
+    margin-block: var(--space-4);
+}
+.basket-section > article > p {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-inline: var(--space-4);
+    width: fit-content;
+}
+
+/* container queries */

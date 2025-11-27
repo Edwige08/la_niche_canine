@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Leckerli+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+    <link rel="stylesheet" href="style/main.css" />
+    <title>La Niche Canine</title>
+</head>
+
+<body>
+    <header>
+        <custom-navbar></custom-navbar>
+    </header>
+
+    <main>
+        <h1>
+            Mon panier
+        </h1>
+        <section class="basket-section flow">
+            <article>
+                <img src="/assets/doghouse_to_the_moon_1.jpg" alt="Niche 'To the moon' pour petit chien" />
+                <h2>Niche 'TO THE MOON'</h2>
+                    <p class="product-price">100.00&nbsp;€</p>
+                <c-counter start="1"></c-counter>
+            </article>
+            <article>
+                <img src="/assets/doghouse_baril.jpg" alt="Niche 'To the moon' pour petit chien" />
+                <h2>Niche baril pour grand chien</h2>
+                    <p class="product-price flex-row-center">80.00&nbsp;€</p>
+                <c-counter start="1"></c-counter>
+            </article>
+            <div>
+                <p class="text-lg">Total du panier : </p>
+                <p class="product-price">180.00 €</p>
+                <custom-button>Valider mon panier</custom-button>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="/components/navbar.js" defer></script>
+    <script src="/components/button.js" defer></script>
+    <script src="/components/button-circle.js" defer></script>
+    <script src="/components/counter.js"></script>
+    <script src="/components/footer.js" defer></script>
+</body>
+
+</html>

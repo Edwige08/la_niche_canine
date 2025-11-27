@@ -1,0 +1,10 @@
+@import url("reset.css") layer(reset);
+@import url("variables.css") layer(token);
+@import url("global.css") layer(base);
+@import url("composition.css") layer(composition);
+@import url("block.css") layer(block);
+@import url("utilities.css") layer(utilities);
+
+@layer reset, token, base, composition, block, utilities;
+
+/* permet de modulariser notre CSS en plusieurs fichiers */
